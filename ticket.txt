@@ -1,0 +1,3 @@
+Nombre producto | Cantidad | Subtotal
+Teclado Redragon | Cantidad: 2 | Subtotal: $46000.2
+TOTAL A PAGAR: $46000.2
